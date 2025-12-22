@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/ZhiHuHuLoginPage/ZhiHuHuLoginPage",
+    "pages/ZhiHuHuRegisterPage/ZhiHuHuRegisterPage",
+    "pages/ZhiHuHuHomePage/ZhiHuHuHomePage",
+    "pages/MinePage/MinePage",
+    "pages/CNKIPage/CNKIPage",
+    "pages/DetailPage/DetailPage",
+    "pages/Index"
+  ]
+}
